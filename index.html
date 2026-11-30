@@ -70,6 +70,16 @@
     /* Header */
     h1 { font-size: 40px; line-height: 48px; font-weight: 300; margin: 24px 0 16px; }
     p { margin: 0 0 16px; }
+    .profile {
+      float: right; width: 30%; max-width: 231px;
+      margin: 6px 0 16px 24px;
+    }
+    .profile img {
+      display: block; width: 100%; height: auto;
+      border-radius: 4px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.16), 0 2px 10px rgba(0, 0, 0, 0.12);
+    }
+    #about::after { content: ""; display: block; clear: both; }
 
     /* Sections */
     h2 { font-size: 28px; line-height: 1.2; font-weight: 400; margin: 40px 0 24px; }
@@ -116,6 +126,10 @@
     footer .inner { max-width: 800px; margin: 0 auto; padding: 9px 15px 8px; }
 
     @media (max-width: 576px) {
+      .profile { float: none; width: 60%; max-width: 240px; margin: 0 auto 20px; }
+      nav .inner { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; padding: 8px 9px; }
+      nav .inner::-webkit-scrollbar { display: none; }
+      nav a { padding: 8px 6px; font-size: 15px; white-space: nowrap; }
       .entries > li { flex-direction: column; gap: 6px; }
       .entries .abbr { flex: none; width: 103px; }
       dl.skills { grid-template-columns: 1fr; }
@@ -139,6 +153,7 @@
 <main class="container">
   <section id="about">
     <h1>Zhang Kai</h1>
+    <div class="profile"><img src="assets/img/prof_pic.jpg" alt="Photo of Zhang Kai" width="500" height="600"></div>
     <p>I am Zhang Kai, an undergraduate student in Computer Science at the
       <a href="https://www.comp.nus.edu.sg/">National University of Singapore</a> (expected May 2028).
       I am currently a research assistant at <a href="https://github.com/Xtra-Computing">NUS Xtra Lab</a>,
